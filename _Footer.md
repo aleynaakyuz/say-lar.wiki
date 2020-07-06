@@ -1,1 +1,2 @@
-This button opens a something like a message page. In our example I’m making a pull request to myself but usually you are going to make changes to someone else’s code, so it is important that message you write is understandable.![](https://drive.google.com/file/d/1uvQX3hw69tG-tpmewAJIOX22WskOJJzg/view)
+This button opens a something like a message page. In our example I’m making a pull request to myself but usually you are going to make changes to someone else’s code, so it is important that message you write is understandable.
+![](https://drive.google.com/file/d/1uvQX3hw69tG-tpmewAJIOX22WskOJJzg/view)
