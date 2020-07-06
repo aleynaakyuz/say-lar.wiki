@@ -1,0 +1,2 @@
+**Pull request:** After you create your branch, you can add your changes to the main branch. This is called merging and to merge your branch with master branch you must make a pull request. After you make your changes you are going to see a button called Compare & pull request. 
+![](https://drive.google.com/drive/u/0/folders/1iI3kPI9i7XEdnyRQRAo6hzBosUt-l8iT)
